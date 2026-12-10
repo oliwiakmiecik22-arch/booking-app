@@ -1,27 +1,17 @@
 # Spoke
 
-The build of Spoke, a bike repair booking app. You design in Figma, Codex builds from your frames, and you check the result.
+A starting point for a bike repair booking app, intended for a Figma-to-code exercise using Codex.
 
-## Start the app
+## Status
 
-Open this folder in a terminal (in GitHub Desktop: Repository, Open in Terminal) and run:
+The current application is the Vite/React starter screen. Booking screens, a booking flow, design tokens and project components have not yet been implemented. `LOG.md` and `REFLECTION.md` are unfilled assignment templates; they are retained for the student to complete during the work. The repository does not yet demonstrate a completed Figma-to-code workflow.
 
-```
+## Run locally
+
+```bash
 npm install
 npm run dev
+npm run build
 ```
 
-The app runs at http://localhost:5173. Stop it with Ctrl+C.
-
-## What is in this repo
-
-| File | What it is for |
-|---|---|
-| `AGENTS.md` | The rules Codex and Claude read before every task. |
-| `LOG.md` | Your process log for the assignment. Fill it in while you work. |
-| `REFLECTION.md` | Your reflection for the assignment. |
-| `src/` | The app. Tokens go in `src/styles/tokens.css`, components in `src/components/`. |
-
-## Keep this repo public and clean
-
-Anyone can read this repo. Never commit passwords, API keys or `.env` files.
+Built with React, TypeScript and Vite. See [AGENTS.md](AGENTS.md) for the exercise's implementation instructions.
